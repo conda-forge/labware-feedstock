@@ -1,5 +1,5 @@
 context:
-  version: "0.2.18"
+  version: "0.2.19"
 
 package:
   name: labware
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/labware/labware-${{ version }}.tar.gz
-  sha256: 403b05b7919d0978269f79899aff0394b664ffe935e1c566dc6798aa20ba1710
+  sha256: 4f04349474cdde9aa7d624cd6bc45f6773b4bc2ff96ca55521b6d65b1c60ee29
 
 build:
   number: 0
